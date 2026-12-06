@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>قريب | تسجيل</title>
+<meta name="theme-color" content="#E9F0EE">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="login">
+  <form id="loginForm" class="login-box" autocomplete="off">
+    <h1>قريب</h1>
+    <p class="hint">اكتب اسمك ليظهر للأجهزة القريبة منك.</p>
+    <label for="nameIn" class="sr">اسمك</label>
+    <input id="nameIn" maxlength="30" placeholder="الاسم">
+    <p id="loginErr" class="err" role="alert" hidden>اكتب اسمك أولًا.</p>
+    <button class="btn main" type="submit">تسجيل</button>
+    <a class="btn plain" id="loginCancel" hidden>إلغاء</a>
+  </form>
+</main>
+<script src="login.js"></script>
+</body>
+</html>

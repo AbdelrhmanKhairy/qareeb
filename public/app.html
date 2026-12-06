@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>قريب</title>
+<meta name="theme-color" content="#E9F0EE">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{if(!(localStorage.getItem('qareeb-name')||'').trim())location.replace('index.html'+location.search)}catch(e){}</script>
+</head>
+<body>
+<header>
+  <h1>قريب</h1>
+  <div class="head-actions">
+    <span id="status" class="dot" role="img" aria-label="غير متصل"></span>
+    <button id="roomBtn" class="btn small">غرفة خاصة</button>
+  </div>
+</header>
+<main>
+  <section class="radar" id="radar" aria-label="الأجهزة القريبة">
+    <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+    <div class="ripple"></div>
+    <button class="me" id="me" aria-label="تغيير اسم جهازك"></button>
+    <div id="peers"></div>
+  </section>
+  <p class="myname">أنت تظهر باسم <strong id="myname"></strong></p>
+  <p id="hint" class="hint"></p>
+  <section id="transfers" aria-live="polite"></section>
+</main>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="panel" role="dialog" aria-labelledby="sheetTitle">
+    <h2 id="sheetTitle"></h2>
+    <button class="btn main" id="pickFiles">اختيار ملفات</button>
+    <textarea id="textBox" placeholder="أو اكتب نصًا لإرساله" aria-label="النص المراد إرساله"></textarea>
+    <button class="btn" id="sendText">إرسال النص</button>
+    <button class="btn plain" data-close>إغلاق</button>
+  </div>
+</div>
+
+<div class="sheet" id="roomSheet" hidden>
+  <div class="panel" role="dialog" aria-labelledby="roomTitle">
+    <h2 id="roomTitle">غرفة خاصة</h2>
+    <p class="hint" id="roomInfo"></p>
+    <button class="btn main" id="newRoom">إنشاء غرفة جديدة</button>
+    <div class="join">
+      <input id="roomCode" inputmode="numeric" maxlength="4" placeholder="كود من 4 أرقام" aria-label="كود الغرفة">
+      <button class="btn" id="joinRoom">دخول</button>
+    </div>
+    <button class="btn plain" id="leaveRoom" hidden>الخروج من الغرفة</button>
+    <button class="btn plain" data-close>إغلاق</button>
+  </div>
+</div>
+
+<input type="file" id="file" multiple hidden>
+<script src="app.js"></script>
+</body>
+</html>
